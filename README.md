@@ -26,3 +26,7 @@ Notebook 和 LICENSE 使用课件给出的固定版本。
 
 - [PyTorch Training a Classifier](https://github.com/pytorch/tutorials/blob/985b9614dfbd81bfbe188b9f40a47805387bc1aa/_downloads/4e865243430a47a00d551ca0579a6f6c/cifar10_tutorial.ipynb)
 - [PyTorch Tutorials LICENSE](https://github.com/pytorch/tutorials/blob/9e8a306f78aaea3dfa867f9d7466f231f3a9c62f/LICENSE)
+
+## 本次实验结果
+
+输入批次张量形状为 `[4, 3, 32, 32]`。在10,000张测试图像上预测正确5553张，准确率为55.53%。各类别准确率和错例记录见 notes.md，图像与训练输出见 Notebook。
